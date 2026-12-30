@@ -36,10 +36,12 @@
 
 .playground__content:nth-child(1) {
     filter: blur(10px);
+    z-index: 1;
 }
 
 .playground__content:nth-child(2) {
     clip-path: circle(150px at var(--x) var(--y));
+    z-index: 2;
 }
 
 .playground__title {
