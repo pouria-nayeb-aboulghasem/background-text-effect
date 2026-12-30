@@ -31,6 +31,10 @@ Focus text effect created by html, css and vanilla js.
 
 MIT copyright.
 
+## Demo
+
+[View background focus text effect live demo](https://pouria-nayeb-aboulghasem.github.io/background-text-effect/)
+
 ## Screenshot
 
 ![focus text effect](preview.jpg)
